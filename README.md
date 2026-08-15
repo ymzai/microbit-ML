@@ -1,3 +1,5 @@
+
+
 # microbit-ML
 A proof of concept of teaching ML on the new micro:bit v2. 
 
@@ -32,6 +34,7 @@ Several methods are available for the module:
 Here is a simple program that lets the micro:bit play a happy sound whenever it detects the clap pattern:
 
 ```python
+from microbit import Sound
 import clapdetector
 
 clapdetector.listen()
